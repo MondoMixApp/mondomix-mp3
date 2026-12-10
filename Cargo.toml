@@ -1,0 +1,16 @@
+[package]
+name = "mondomix-mp3"
+description = "MP3 encoder used by MondoMix: a small separate program around LAME"
+version = "0.1.9"
+edition = "2021"
+license = "LGPL-3.0-or-later"
+repository = "https://github.com/MondoMixApp/mondomix-mp3"
+publish = false
+
+[[bin]]
+name = "mondomix-mp3"
+path = "src/main.rs"
+
+[dependencies]
+mp3lame-sys = "0.2"
+hound = "3"
