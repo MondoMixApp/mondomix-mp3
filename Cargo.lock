@@ -26,7 +26,7 @@ checksum = "62adaabb884c94955b19907d60019f4e145d091c75345379e70d1ee696f7854f"
 
 [[package]]
 name = "mondomix-mp3"
-version = "0.1.10"
+version = "0.1.11"
 dependencies = [
  "hound",
  "mp3lame-sys",
