@@ -9,7 +9,7 @@ the Rust crate [mp3lame-sys](https://github.com/DoumanAsh/mp3lame-sys)
 MondoMix ships this program next to the app and starts it as a separate
 process. LAME is linked into this program only, never into MondoMix itself.
 This repository holds the complete source of the program as shipped in
-MondoMix 0.1.11, so you can read it, change it and build your own.
+MondoMix 0.1.12, so you can read it, change it and build your own.
 
 ## Build
 
