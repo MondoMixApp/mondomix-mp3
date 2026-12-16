@@ -1,7 +1,7 @@
 [package]
 name = "mondomix-mp3"
 description = "MP3 encoder used by MondoMix: a small separate program around LAME"
-version = "0.1.13"
+version = "0.1.14"
 edition = "2021"
 license = "LGPL-3.0-or-later"
 repository = "https://github.com/MondoMixApp/mondomix-mp3"
